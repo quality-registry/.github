@@ -4,3 +4,9 @@ projects: ["quality-registry/1"]
 body:
   - type: markdown
     attributes: { value: "Describe the task here." }
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations:
+      required: true
