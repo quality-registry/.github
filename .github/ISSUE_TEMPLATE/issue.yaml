@@ -2,8 +2,6 @@ name: Task
 description: Create a new task
 projects: ["quality-registry/1"]
 body:
-  - type: markdown
-    attributes: { value: "Describe the task here." }
   - type: textarea
     id: description
     attributes:
